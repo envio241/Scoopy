@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>videy update terkini😘</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+    padding: 15px;
+    background: #ffffff;
+    color: #111111;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 1050px;
+    margin: 45px auto 25px;
+    padding: 65px 45px 35px;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 55px;
+    box-shadow: 0 5px 35px rgba(0,0,0,.035);
+}
+
+/* PLAY BUTTON + ANIMASI */
+.play-icon {
+    width: 158px;
+    height: 158px;
+    margin: 0 auto 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #343d4e;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: .2s;
+    animation: pulsePlay 1.5s ease-in-out infinite;
+}
+
+.play-icon:active {
+    transform: scale(.94);
+}
+
+.play-icon svg {
+    width: 72px;
+    height: 72px;
+    fill: white;
+    margin-left: 8px;
+}
+
+/* EFEK TOMBOL BERDENYUT */
+@keyframes pulsePlay {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(52, 61, 78, .4);
+    }
+    50% {
+        transform: scale(1.10);
+        box-shadow: 0 0 0 15px rgba(52, 61, 78, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(52, 61, 78, 0);
+    }
+}
+
+h1 {
+    font-size: clamp(34px, 6vw, 72px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-bottom: 60px;
+}
+
+/* QUALITY BOX */
+.quality-box {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto 55px;
+    padding: 35px 20px;
+    background: #f5f6fa;
+    border: 1px solid #e5e7eb;
+    border-radius: 100px;
+}
+
+.server-icon {
+    color: #2864e8;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.quality-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: #202938;
+    font-size: clamp(17px, 3.5vw, 42px);
+    font-weight: 500;
+}
+
+.quality {
+    padding: 5px 25px;
+    color: #111111;
+    background: #e8ebf0;
+    border-radius: 40px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.check {
+    width: 45px;
+    height: 45px;
+    margin: 15px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: #19a354;
+    border-radius: 50%;
+    font-size: 29px;
+    font-weight: bold;
+}
+
+/* INSTRUCTION */
+.instruction {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 75px;
+    text-align: left;
+    color: #505b6b;
+    font-size: clamp(18px, 3.5vw, 42px);
+    line-height: 1.35;
+}
+
+.dot {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    background: #2864e8;
+    border-radius: 50%;
+}
+
+/* TOMBOL LANJUTKAN */
+.watch-button {
+    width: 100%;
+    min-height: 125px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 20px;
+    color: white;
+    background: #1e293b;
+    border-radius: 100px;
+    text-decoration: none;
+    font-size: clamp(22px, 4vw, 43px);
+    font-weight: bold;
+    box-shadow: 0 15px 25px rgba(0,0,0,.10);
+    transition: .2s;
+}
+
+.watch-button:active {
+    transform: scale(.98);
+}
+
+.arrow {
+    font-size: 1.4em;
+}
+
+.bottom-line {
+    margin-top: 75px;
+    border-top: 1px solid #eeeeee;
+}
+
+/* HISTATS */
+#histats_counter {
+    display: block;
+    width: 100%;
+    margin: 20px auto 30px;
+    text-align: center;
+    clear: both;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        margin: 15px auto 20px;
+        padding: 55px 20px 25px;
+        border-radius: 35px;
+    }
+
+    .play-icon {
+        width: 125px;
+        height: 125px;
+        margin-bottom: 35px;
+    }
+
+    .play-icon svg {
+        width: 58px;
+        height: 58px;
+    }
+
+    h1 {
+        font-size: 37px;
+        letter-spacing: -1px;
+        margin-bottom: 55px;
+    }
+
+    .quality-box {
+        padding: 30px 12px;
+        margin-bottom: 50px;
+        border-radius: 75px;
+    }
+
+    .quality-text {
+        font-size: 19px;
+        gap: 7px;
+    }
+
+    .quality {
+        padding: 5px 17px;
+    }
+
+    .instruction {
+        gap: 14px;
+        margin-bottom: 60px;
+        font-size: 22px;
+    }
+
+    .dot {
+        width: 13px;
+        height: 13px;
+    }
+
+    .watch-button {
+        min-height: 95px;
+        gap: 12px;
+        padding: 15px;
+        font-size: 23px;
+    }
+
+    .bottom-line {
+        margin-top: 50px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- PLAY VIDEO -->
+    <a href="https://videotourl.com/videos/1797251751759-f51d3a08-c8dc-44e5-b51e-75b2008a56c3.mp4"
+       class="play-icon"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Putar video">
+
+        <svg viewBox="0 0 24 24">
+            <path d="M7 4.5c0-1.1 1.2-1.8 2.2-1.2l12 7.3c.9.6.9 1.9 0 2.5l-12 7.3C8.2 21 7 20.3 7 19.2z"/>
+        </svg>
+
+    </a>
+
+    <h1>FullHD Video</h1>
+
+    <!-- INSTRUCTION -->
+    <div class="instruction">
+        <span class="dot"></span>
+        <span>Click the button for watch.</span>
+    </div>
+
+    <!-- SHOPEE LINK -->
+    <a href="https://hai8g.com/4/11810812"
+       class="watch-button"
+       target="_blank"
+       rel="nofollow sponsored noopener noreferrer">
+
+        <span>LANJUT MENONTON</span>
+        <span class="arrow">→</span>
+
+    </a>
+
+    <div class="bottom-line"></div>
+
+</div>
+<!-- HISTATS COUNTER -->
+<div id="histats_counter"></div>
+
+<script type="text/javascript">
+var _Hasync = _Hasync || [];
+_Hasync.push(['Histats.start', '1,5064874,4,9,110,60,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+
+(function() {
+  var hs = document.createElement('script');
+  hs.type = 'text/javascript';
+  hs.async = true;
+  hs.src = '//s10.histats.com/js15_as.js';
+  (document.getElementsByTagName('head')[0] ||
+   document.getElementsByTagName('body')[0]).appendChild(hs);
+})();
+</script>
+
+<noscript>
+<a href="/" target="_blank">
+  <img src="//sstatic1.histats.com/0.gif?5064874&101"
+       alt="stats counter" border="0">
+</a>
+</noscript>
+
+<!-- POPUNDER ADS -->
+<script>
+(function(s){
+  s.dataset.zone='12454566';
+  s.src='https://llvpn.com/tag.min.js';
+})([document.documentElement, document.body]
+  .filter(Boolean)
+  .pop()
+  .appendChild(document.createElement('script')));
+</script>
+<!-- END POPUNDER ADS -->
+    
+</body>
+</html>
